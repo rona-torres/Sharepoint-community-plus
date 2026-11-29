@@ -1,8 +1,8 @@
 # Community Plus SharePoint Site (2023)
 
-A SharePoint Online communication site I founded and led in 2023 as an internal knowledge and engagement hub for a customer-facing business team. I served as **SharePoint Site Founder & Leader [Dedicated]**, working alongside a digital-team site leader, a project manager and a group of site admins.
+A SharePoint Online communication site I founded and led from August 2022 to its launch in July 2023, as an internal knowledge and engagement hub for a customer-facing business team. I served as **SharePoint Site Founder & Leader [Dedicated]**, working with **2 directors and 17 other team members from 2 departments**, including a digital-team site leader, a project manager and a group of site admins.
 
-> **Note on confidentiality:** The screenshots below come from an internal company intranet. Colleagues' names and photos, internal-only content, team names and event details have been blurred. No internal documents, links or data are included in this repository.
+> **Note on confidentiality:** The screenshots and timeline below come from an internal company intranet. Colleagues' names and photos, internal-only content, team names and event details have been blurred. No internal documents, links or data are included in this repository.
 
 ## Purpose
 
@@ -32,13 +32,24 @@ As Site Founder & Leader for the Dedicated team, I:
 - **Initiated the project** and defined the site's purpose with the community's needs as the starting point.
 - **Designed the information architecture**: the top navigation, the home-page layout and how content is grouped for the Dedicated and Digital teams.
 - **Built the pages** in SharePoint Online using modern web parts (hero, quick links, news/carousel, events, people and text web parts) with a consistent visual style.
-- **Coordinated a cross-team group** of site leaders, a project manager and site admins, and set up admin ownership for each sub-team so content stays current.
+- **Coordinated a cross-department team** of 2 directors and 17 other members (site leaders, a project manager and site admins), and set up admin ownership for each sub-team so content stays current.
 - **Wrote the "How to use" guide** so colleagues could adopt the site without training sessions.
-- **Launched and published** the site in July 2023.
+- **Planned and tracked the project** in a Gantt-based tracker covering tasks, owners, deliverables and status.
+- **Led a two-phase delivery**: built the first version, gathered feedback from leaders, presented four redesign options to management, then rolled the site out at a team all-hands in April 2023 and published it in July 2023.
+
+## How the project was planned
+
+I planned and tracked the work in an Excel project tracker with a Gantt view, listing each task's owner, deliverables, working days and status. The chart below is a simplified version of that plan, showing phases and dates only.
+
+![Project timeline](images/project-timeline.png)
+
+**Phase I (Aug to Sep 2022):** gathered requirements, designed the navigation, assigned site sections to team members, recorded a how-to video for contributors, and ran content review and approval rounds.
+
+**Phase II (Oct 2022 to Jul 2023):** opened the site to leaders for testing, redesigned the landing page based on management feedback, built additional pages and moved content into place, prepared a walkthrough and rollout roadmap, soft-launched at the April 2023 all-hands, and published the site in July 2023.
 
 ## Skills demonstrated
 
-SharePoint Online (modern communication sites) · Information architecture · Intranet/page design · Content governance and site administration · Stakeholder and team coordination · User onboarding documentation
+SharePoint Online (modern communication sites) · Project planning & Gantt tracking · Information architecture · Intranet/page design · Content governance and site administration · Stakeholder and team coordination · User onboarding documentation
 
 ## Screenshots
 
