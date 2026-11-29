@@ -2,7 +2,7 @@
 
 A SharePoint Online communication site I founded and led from August 2022 to its launch in July 2023, as an internal knowledge and engagement hub for a customer-facing business team. I served as **SharePoint Site Founder & Leader [Dedicated]**, working with **2 directors and 17 other team members from 2 departments**, including a digital-team site leader, a project manager and a group of site admins.
 
-> **Note on confidentiality:** The screenshots and timeline below come from an internal company intranet. Colleagues' names and photos, internal-only content, team names and event details have been blurred. No internal documents, links or data are included in this repository.
+> **Note on confidentiality:** The screenshots, video and timeline below come from an internal company intranet. Colleagues' names and photos, internal-only content, team names and event details have been blurred. No internal documents, links or data are included in this repository.
 
 ## The story behind the project
 
@@ -75,6 +75,9 @@ I planned and tracked the work in an Excel project tracker with a Gantt view, li
 SharePoint Online (modern communication sites) · Project planning & Gantt tracking · Information architecture · Intranet/page design · Content governance and site administration · Stakeholder and team coordination · User onboarding documentation
 
 ## Screenshots
+
+### Site walkthrough (video)
+A short, silent screen recording of the home page and the team page, with internal content and colleagues' details blurred: [watch the walkthrough (20 seconds)](media/site-walkthrough.mp4).
 
 ### Home page
 ![Home page (redacted)](images/home-page.png)
