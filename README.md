@@ -19,6 +19,14 @@ A SharePoint Online communication site I founded and led from August 2022 to its
 
 **Building the team and the site.** Once I understood the platform, I put together the team that would help me build it, assigned each person a section to own, and recorded how-to videos so everyone could contribute content. We also created a video montage showing what a day in the life of a Client Success Manager looks like, to make the site feel personal to the people using it.
 
+**What I learned.** The biggest lesson was to say yes to a challenge, even in an area I knew nothing about. Stepping into the unknown pushed me to grow in three ways:
+
+- **Resourcefulness.** With no SharePoint experience and no one assigned to teach me, I found my own way through tutorials, internal documentation, IT support and peers in other departments. I learned that not knowing something yet is just the starting point.
+- **Collaboration.** Delivering the site meant working with 2 directors and 17 colleagues across 2 departments, each with different priorities. I learned to listen first, build on other people's expertise, and turn feedback (including a full landing-page redesign) into a better result.
+- **Time management.** I built this project alongside my regular responsibilities, over almost a year. Breaking it into phases, tracking every task in a Gantt plan and setting clear owners and deadlines kept it moving without letting my day-to-day work slip.
+
+**What I bring to a new organization.** I don't wait to be an expert before I start. When I see a problem, like people losing time hunting for information, I raise my hand, learn what I need to learn, bring the right people together and see it through to launch. I'd bring that same initiative, curiosity and follow-through to any team I join, whether the challenge is a new tool, a new process or something none of us has tried before.
+
 ## Purpose
 
 The team's resources, updates and events were spread across email threads, shared folders and chat channels. The goal was a single, easy-to-navigate home where team members could:
