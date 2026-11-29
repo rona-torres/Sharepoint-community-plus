@@ -1,4 +1,4 @@
-# Community Plus SharePoint Site (2023)
+# SAP Concur Community Plus SharePoint Site (2023)
 
 A SharePoint Online communication site I founded and led from August 2022 to its launch in July 2023, as an internal knowledge and engagement hub for a customer-facing business team. I served as **SharePoint Site Founder & Leader [Dedicated]**, working with **2 directors and 17 other team members from 2 departments**, including a digital-team site leader, a project manager and a group of site admins.
 
