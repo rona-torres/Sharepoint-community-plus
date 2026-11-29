@@ -4,6 +4,21 @@ A SharePoint Online communication site I founded and led from August 2022 to its
 
 > **Note on confidentiality:** The screenshots and timeline below come from an internal company intranet. Colleagues' names and photos, internal-only content, team names and event details have been blurred. No internal documents, links or data are included in this repository.
 
+## The story behind the project
+
+**Why we built it.** Our team relied on a slew of different systems to find process documents, so people spent a lot of time just looking for the right file or the right person to ask. We asked ourselves: why not create one place that stores a repository of these processes, or links out to the systems where they live? The goal was to cut the time spent searching for process documents and to show employees exactly who to contact for specific needs, such as IT, Legal or Contract Implementation.
+
+**How it started.** I asked my director for a project I could take on outside my normal day-to-day tasks, and this was the one they gave me. The catch: I had never built a SharePoint site before.
+
+**How I learned.** I taught myself from the ground up:
+
+- I watched YouTube tutorials on SharePoint and took detailed notes.
+- I searched our internal resources for guidance on setting up a site for our department, and worked with the IT department on setup questions.
+- I spoke with SharePoint site leaders from other departments, such as the Legal team, who already had polished sites, and learned from what worked for them.
+- I studied the technical background of SharePoint Online: site structure, pages, web parts, permissions and navigation.
+
+**Building the team and the site.** Once I understood the platform, I put together the team that would help me build it, assigned each person a section to own, and recorded how-to videos so everyone could contribute content. We also created a video montage showing what a day in the life of a Client Success Manager looks like, to make the site feel personal to the people using it.
+
 ## Purpose
 
 The team's resources, updates and events were spread across email threads, shared folders and chat channels. The goal was a single, easy-to-navigate home where team members could:
@@ -29,7 +44,7 @@ As the welcome page says, we started by understanding the needs of the community
 
 As Site Founder & Leader for the Dedicated team, I:
 
-- **Initiated the project** and defined the site's purpose with the community's needs as the starting point.
+- **Initiated the project** by asking my director for a stretch assignment, taught myself SharePoint from scratch, and defined the site's purpose with the community's needs as the starting point.
 - **Designed the information architecture**: the top navigation, the home-page layout and how content is grouped for the Dedicated and Digital teams.
 - **Built the pages** in SharePoint Online using modern web parts (hero, quick links, news/carousel, events, people and text web parts) with a consistent visual style.
 - **Coordinated a cross-department team** of 2 directors and 17 other members (site leaders, a project manager and site admins), and set up admin ownership for each sub-team so content stays current.
